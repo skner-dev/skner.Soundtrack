@@ -1,0 +1,60 @@
+:root {
+    --soundtrack-editor-colors-default-border: #191919;
+    
+    --soundtrack-editor-colors-header-background: #3e3e3e;
+    --soundtrack-editor-colors-header-border: #303030;
+
+    --soundtrack-editor-colors-drag-drop-background: #555555;
+    --soundtrack-editor-colors-drag-drop-background-valid: #505050;
+
+    --soundtrack-editor-colors-timeline-background: #2c2c2c;
+    --soundtrack-editor-colors-timeline-border: #151515;
+    --soundtrack-editor-colors-timeline-playhead: #ff6b6b;
+    --soundtrack-editor-colors-timeline-playhead-label: #b44b4b;
+
+    --soundtrack-editor-colors-button-background: #585858;
+    --soundtrack-editor-colors-button-background-hover: #676767;
+    --soundtrack-editor-colors-button-background-checked: #46607c;
+    --soundtrack-editor-colors-button-background-active: #46607c;
+    --soundtrack-editor-colors-button-background-disabled: #585858;
+    --soundtrack-editor-colors-button-background-disabled-hover: #585858;
+    --soundtrack-editor-colors-button-border: #151515;
+
+    --soundtrack-editor-colors-entity-card-background: #454545;
+    --soundtrack-editor-colors-entity-card-background-hover: #3a3f4b;
+    --soundtrack-editor-colors-entity-card-background-checked: #3a3f4b;
+    --soundtrack-editor-colors-entity-card-border: #383838;
+    --soundtrack-editor-colors-entity-card-border-checked: #7baefa;
+
+    --soundtrack-editor-colors-event-card-background: #383838;
+    --soundtrack-editor-colors-event-card-border: #101010;
+
+    --soundtrack-editor-colors-entity-list-border: #191919;
+    --soundtrack-editor-colors-entity-list-title-background: #3e3e3e;
+    --soundtrack-editor-colors-entity-list-title-border: #303030;
+    --soundtrack-editor-colors-entity-list-line-background: #6e6e6e;
+
+    --soundtrack-editor-colors-icon-toggle-background: #454545;
+    --soundtrack-editor-colors-icon-toggle-border: #232323;
+    --soundtrack-editor-colors-icon-toggle-background-hover: #3a3f4b;
+    --soundtrack-editor-colors-icon-toggle-background-checked: #3a3f4b;
+
+    --soundtrack-editor-colors-inspector-border: #191919;
+    --soundtrack-editor-colors-inspector-foldout-background: #3e3e3e;
+    --soundtrack-editor-colors-inspector-foldout-border: #303030;
+
+    --soundtrack-editor-colors-mode-toggle-background: #3c3c3c;
+    --soundtrack-editor-colors-mode-toggle-border: #1e1e1e;
+    --soundtrack-editor-colors-mode-toggle-thumb-background: #5a5a5a;
+    --soundtrack-editor-colors-mode-toggle-thumb-border: #1e1e1e;
+    --soundtrack-editor-colors-mode-toggle-thumb-background-active: #b42828;
+
+    --soundtrack-editor-colors-popup-background: #3c3c3c;
+    --soundtrack-editor-colors-popup-border: #5a5a5a;
+
+    --soundtrack-editor-colors-progress-bar-background: #303030;
+    --soundtrack-editor-colors-progress-bar-border: #252525;
+    --soundtrack-editor-colors-progress-bar-background-filled: #2c5d87;
+
+    --soundtrack-editor-colors-title-label: #ffffff;
+}

@@ -1,0 +1,60 @@
+﻿.soundtrack-editor-progress-bar-container {
+    flex-direction: row;
+}
+
+.soundtrack-editor-progress-bar {
+    flex-grow: 1;
+}
+
+.soundtrack-editor-progress-bar > .unity-progress-bar__background {
+    border-radius: 3px;
+}
+
+.soundtrack-editor-progress-bar > .unity-progress-bar__background > .unity-progress-bar__progress {
+    border-radius: 3px;
+}
+
+.soundtrack-editor-progress-bar-label {
+    min-width: 150px;
+}
+
+.soundtrack-metronome-progress-bar {
+    flex-direction: row;
+    flex-shrink: 0;
+
+    margin-top: 1px;
+    margin-bottom: 1px;
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+.soundtrack-metronome-progress-bar-node-container {
+    flex-direction: row;
+    flex-grow: 1;
+
+    height: 19px;
+}
+
+.soundtrack-metronome-progress-bar-label {
+    min-width: 150px;
+}
+
+.soundtrack-metronome-progress-node {
+    flex-grow: 1;
+
+    margin-left: 2px;
+
+    border-width: 1px;
+    border-radius: 3px;
+
+    background-color: var(--soundtrack-editor-colors-progress-bar-background);
+    border-color: var(--soundtrack-editor-colors-progress-bar-border);
+}
+
+.soundtrack-metronome-first-progress-node {
+    margin-left: 0px;
+}
+
+.soundtrack-metronome-progress-node-filled {
+    background-color: var(--soundtrack-editor-colors-progress-bar-background-filled);
+}

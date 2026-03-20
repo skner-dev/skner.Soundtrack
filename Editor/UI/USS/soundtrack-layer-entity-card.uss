@@ -1,0 +1,12 @@
+.soundtrack-entity-card-select-button .unity-image {
+    visibility: hidden;
+    height: 20px;
+}
+
+.soundtrack-layer-main-entity-card .soundtrack-entity-card-select-button .unity-image {
+    visibility: visible;
+}
+
+.soundtrack-layer-main-entity-card .soundtrack-entity-card-remove-button {
+    visibility: hidden;
+}

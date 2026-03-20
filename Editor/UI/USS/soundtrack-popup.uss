@@ -1,0 +1,36 @@
+﻿.soundtrack-editor-popup {
+    flex-direction: column;
+    
+    padding: 4px;
+
+    border-width: 1px;
+    border-radius: 1px;
+
+    background-color: var(--soundtrack-editor-colors-popup-background);
+    border-color: var(--soundtrack-editor-colors-popup-border);
+}
+
+.soundtrack-editor-popup-panel {
+    padding-bottom: 5px;
+}
+
+.soundtrack-editor-popup-panel-container {
+    margin-bottom: 10px;
+}
+
+.soundtrack-editor-popup-panel-title {
+    margin-left: 3px;
+    margin-bottom: 3px;
+
+    -unity-font-style: bold;
+}
+
+.soundtrack-editor-popup-toggle {
+    flex-direction: row-reverse;
+}
+
+.soundtrack-editor-popup-toggle > .unity-label {
+    margin-left: 1px;
+    -unity-text-align: middle-left;
+    width: 165px;
+}

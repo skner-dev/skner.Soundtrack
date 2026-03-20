@@ -1,0 +1,32 @@
+{
+  "name": "com.skner.soundtrack",
+  "version": "1.0.0",
+  "displayName": "skner's Soundtrack",
+  "description": "A robust and flexible Soundtrack player and manager for Unity.",
+  "documentationUrl": "https://github.com/skner-dev/Soundtrack/tree/master/Documentation~",
+  "changelogUrl": "https://github.com/skner-dev/Soundtrack/blob/master/CHANGELOG.md",
+  "licensesUrl": "https://unity.com/legal/as-terms",
+  "keywords": [],
+  "author": {
+    "name": "skner",
+    "email": "sknerdev@protonmail.com"
+  },
+  "category": "2D",
+  "samples": [
+    {
+      "displayName": "Soundtrack Layer Volume Modulation",
+      "description": "Example on how to change the volume of different Soundtrack Layer based on the player's location.",
+      "path": "Samples~/SoundtrackLayerVolumeModulation"
+    },
+    {
+      "displayName": "Soundtrack Editor",
+      "description": "Contains an example Soundtrack Clip using all the available features, created with the Soundtrack Editor.",
+      "path": "Samples~/SoundtrackEditor"
+    },
+        {
+      "displayName": "Simple Rhythm Game",
+      "description": "Contains a very simple rhythm game using the rhythm provided by skner's Soundtrack.",
+      "path": "Samples~/SimpleRhythmGame"
+    }
+  ]
+}

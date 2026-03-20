@@ -1,0 +1,49 @@
+.soundtrack-editor-root {
+    flex-direction: row; 
+}
+
+.soundtrack-main-panel {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.soundtrack-header-panel {
+    flex-direction: row;
+
+    border-bottom-width: 1px; 
+
+    background-color: var(--soundtrack-editor-colors-header-background); 
+    border-bottom-color: var(--soundtrack-editor-colors-header-border);
+}
+
+.soundtrack-clip-drag-panel {
+    flex-grow: 1;
+    flex-shrink: 0;
+
+    margin: 10px;
+    overflow: hidden;
+}
+
+.soundtrack-inspector-panel {
+    flex-shrink: 1;
+    flex-grow: 1;
+    flex-direction: column; 
+    width: 20%;
+    max-width: 400px;
+    min-width: 350px;
+
+    border-left-width: 2px;
+    border-left-color: var(--soundtrack-editor-colors-default-border);
+}
+
+.soundtrack-timeline-panel {
+    border-bottom-width: 1px;
+    border-bottom-color: var(--soundtrack-editor-colors-default-border);
+}
+
+.soundtrack-lists-panel {
+    flex-grow: 1;
+
+    flex-direction: row; 
+}
+

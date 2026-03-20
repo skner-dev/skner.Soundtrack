@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9b4fa082a37ef1345a032380c268f3f2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_ViewDataDictionary: {instanceID: 0}
+  - _styleSheetsUXML: {fileID: 9197481963319205126, guid: d455d2493e9ced94cb3907df8781d290, type: 3}
+  - _lightThemeStyleSheet: {fileID: 7433441132597879392, guid: 295d48a21de5c1d4e8ad335bea4fedab, type: 3}
+  - _darkThemeStyleSheet: {fileID: 7433441132597879392, guid: 660cb951166da2a4cade507aa8562aea, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

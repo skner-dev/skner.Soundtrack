@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-editor.uss?fileID=7433441132597879392&amp;guid=9ee69cd11c49e0248a5f1b4d2cd951ab&amp;type=3#soundtrack-editor" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-layer-entity-card.uss?fileID=7433441132597879392&amp;guid=b04bef84eef828d419145b6e0523fabb&amp;type=3#soundtrack-layer-entity-card" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-timeline.uss?fileID=7433441132597879392&amp;guid=bfce35a1b86d2be4bb5984398c68f559&amp;type=3#soundtrack-timeline" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-jump-timeline-element.uss?fileID=7433441132597879392&amp;guid=e759aa5db950fe442b2340380c23d90e&amp;type=3#soundtrack-jump-timeline-element" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-editor-toolbar.uss?fileID=7433441132597879392&amp;guid=e28c15dd21f343749b21bcac637f13e9&amp;type=3#soundtrack-editor-toolbar" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-entity-card.uss?fileID=7433441132597879392&amp;guid=72b0dca46ce107d48ab8bfb10d7d554b&amp;type=3#soundtrack-entity-card" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-entity-list.uss?fileID=7433441132597879392&amp;guid=23f656d2b679a484dbee5c6b4e240260&amp;type=3#soundtrack-entity-list" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-inspector.uss?fileID=7433441132597879392&amp;guid=d06256d30256ce8459db80f44a0d7b7e&amp;type=3#soundtrack-inspector" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-jump-inspector.uss?fileID=7433441132597879392&amp;guid=e285a6ef0becd59449e480fba62a4562&amp;type=3#soundtrack-jump-inspector" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-layer-inspector.uss?fileID=7433441132597879392&amp;guid=b4a917ad50603784eb8da7ae1238965f&amp;type=3#soundtrack-layer-inspector" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-context-inspector.uss?fileID=7433441132597879392&amp;guid=fb872ead951379046a8704811949b72c&amp;type=3#soundtrack-context-inspector" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-fields.uss?fileID=7433441132597879392&amp;guid=9e27bb5a590f077438b150d55f9b13de&amp;type=3#soundtrack-fields" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-info.uss?fileID=7433441132597879392&amp;guid=0fe6b5fd24fa3c546bd149fe954fc4fc&amp;type=3#soundtrack-info" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-drag-drop.uss?fileID=7433441132597879392&amp;guid=b4cf11d73d137ed4699b39a14eb4c7b5&amp;type=3#soundtrack-drag-drop" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-mode-toggle.uss?fileID=7433441132597879392&amp;guid=eba8c5cf64ad3934e9c862af16a14623&amp;type=3#soundtrack-mode-toggle" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-sequence-entity-card.uss?fileID=7433441132597879392&amp;guid=4836ae9572ea87c40b220fb93ddd73ce&amp;type=3#soundtrack-sequence-entity-card" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-progress-bars.uss?fileID=7433441132597879392&amp;guid=c0f37117c0259fd4c9bd3b448d6aedaf&amp;type=3#soundtrack-progress-bars" />
+    <Style src="project://database/Assets/Packages/Editor/UI/USS/soundtrack-popup.uss?fileID=7433441132597879392&amp;guid=8dd0d32867478cc4b9cfef293c813724&amp;type=3#soundtrack-popup" />
+</ui:UXML>

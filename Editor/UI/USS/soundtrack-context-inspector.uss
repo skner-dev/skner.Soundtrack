@@ -1,0 +1,7 @@
+﻿.soundtrack-frame-context-inspector {
+
+}
+
+.soundtrack-frame-context-field > .unity-label  {
+	min-width: 150px;
+}

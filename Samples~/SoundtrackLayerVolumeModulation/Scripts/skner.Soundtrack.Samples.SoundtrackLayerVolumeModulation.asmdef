@@ -1,0 +1,16 @@
+{
+    "name": "skner.Soundtrack.Samples.SoundtrackLayerVolumeModulation",
+    "rootNamespace": "skner.Soundtrack.Samples.SoundtrackLayerVolumeModulation",
+    "references": [
+        "GUID:dea3dd49094944e499fd9c93a723b134"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

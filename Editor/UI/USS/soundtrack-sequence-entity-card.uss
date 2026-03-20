@@ -1,0 +1,29 @@
+.soundtrack-sequence-test-card-schedule-toggle {
+    position: absolute;
+    right: 1%;
+
+	width: 32px;
+    height: 32px;
+
+    margin: 6px;
+    padding: 4px;
+
+    border-width: 2px;
+    border-radius: 5px;
+
+    background-color: var(--soundtrack-editor-colors-entity-card-background);
+    border-color: var(--soundtrack-editor-colors-entity-card-border);
+}
+
+.soundtrack-sequence-test-card-schedule-toggle:hover {
+    padding: 5px;
+
+    background-color: var(--soundtrack-editor-colors-entity-card-background-hover);
+}
+
+.soundtrack-sequence-test-card-schedule-toggle:checked {
+    padding: 5px;
+
+    background-color: var(--soundtrack-editor-colors-entity-card-background-checked);
+    border-color: var(--soundtrack-editor-colors-entity-card-border-checked);
+}

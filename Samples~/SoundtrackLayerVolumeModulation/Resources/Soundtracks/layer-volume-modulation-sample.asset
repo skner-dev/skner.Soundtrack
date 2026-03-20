@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d9a97e40a519824b91be5a70bfa1666, type: 3}
+  m_Name: layer-volume-modulation-sample
+  m_EditorClassIdentifier: 
+  SoundtrackLayers:
+  - Name: Base
+    ColorTag: {r: 0.14236562, g: 0.8066296, b: 0.3180607, a: 1}
+    AudioClip: {fileID: 8300000, guid: 1c8132f5183a09b48849f036c4ba10a0, type: 3}
+    Bpm: 180
+    StartOffset:
+      DurationReference: 0
+      Value: 0
+      Unit: 1
+    TimeSignature:
+      BeatsPerMeasure: 4
+  - Name: Indoors
+    ColorTag: {r: 0.08934548, g: 0.7610127, b: 0.817473, a: 1}
+    AudioClip: {fileID: 8300000, guid: 01c0500a40e226e4d9ffc89c8f9c6c1b, type: 3}
+    Bpm: 180
+    StartOffset:
+      DurationReference: 0
+      Value: 0
+      Unit: 1
+    TimeSignature:
+      BeatsPerMeasure: 4
+  - Name: Outdoors
+    ColorTag: {r: 0.83835065, g: 0.45571825, b: 0.2144528, a: 1}
+    AudioClip: {fileID: 8300000, guid: e30d362662cb6c044aa2cf98382e322c, type: 3}
+    Bpm: 180
+    StartOffset:
+      DurationReference: 0
+      Value: 0
+      Unit: 1
+    TimeSignature:
+      BeatsPerMeasure: 4
+  SoundtrackSequences:
+  - Name: Infinite Loop
+    ColorTag: {r: 0.8018571, g: 0.7204245, b: 0.16689669, a: 1}
+    Loop:
+      Enabled: 1
+      StartIndex: 0
+    SoundtrackJumps:
+    - Name: 
+      ColorTag: {r: 0.21721795, g: 0.7917935, b: 0.8189492, a: 1}
+      From:
+        TimeReference: 2
+        Value: 20
+        Unit: 3
+      To:
+        TimeReference: 2
+        Value: 4
+        Unit: 3
+      BlendSettings:
+        FadeInDuration:
+          DurationReference: 1
+          Value: 0.5
+          Unit: 2
+        FadeOutDuration:
+          DurationReference: 1
+          Value: 0.5
+          Unit: 2

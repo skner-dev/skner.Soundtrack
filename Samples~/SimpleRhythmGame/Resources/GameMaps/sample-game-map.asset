@@ -1,0 +1,256 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec13407aefd886342a2f456f71968117, type: 3}
+  m_Name: sample-game-map
+  m_EditorClassIdentifier: 
+  SoundtrackClip: {fileID: 11400000, guid: 5c121d57a8825e14d8e3e9ddc8973489, type: 2}
+  Notes:
+  - Track: 0
+    BeatPosition: 0
+  - Track: 3
+    BeatPosition: 2
+  - Track: 0
+    BeatPosition: 4
+  - Track: 3
+    BeatPosition: 6
+  - Track: 0
+    BeatPosition: 8
+  - Track: 1
+    BeatPosition: 8.5
+  - Track: 0
+    BeatPosition: 9
+  - Track: 2
+    BeatPosition: 9.25
+  - Track: 3
+    BeatPosition: 10
+  - Track: 2
+    BeatPosition: 10.5
+  - Track: 3
+    BeatPosition: 11
+  - Track: 0
+    BeatPosition: 11.5
+  - Track: 2
+    BeatPosition: 12
+  - Track: 2
+    BeatPosition: 12.5
+  - Track: 1
+    BeatPosition: 12.75
+  - Track: 0
+    BeatPosition: 13.25
+  - Track: 3
+    BeatPosition: 14
+  - Track: 2
+    BeatPosition: 15
+  - Track: 3
+    BeatPosition: 16
+  - Track: 2
+    BeatPosition: 16.5
+  - Track: 3
+    BeatPosition: 17
+  - Track: 0
+    BeatPosition: 17.25
+  - Track: 1
+    BeatPosition: 18
+  - Track: 1
+    BeatPosition: 18.75
+  - Track: 2
+    BeatPosition: 19
+  - Track: 0
+    BeatPosition: 19.5
+  - Track: 3
+    BeatPosition: 20
+  - Track: 1
+    BeatPosition: 20.5
+  - Track: 2
+    BeatPosition: 20.75
+  - Track: 0
+    BeatPosition: 21.25
+  - Track: 3
+    BeatPosition: 22
+  - Track: 2
+    BeatPosition: 23
+  - Track: 0
+    BeatPosition: 24
+  - Track: 2
+    BeatPosition: 25
+  - Track: 0
+    BeatPosition: 26
+  - Track: 1
+    BeatPosition: 27
+  - Track: 0
+    BeatPosition: 28
+  - Track: 1
+    BeatPosition: 29
+  - Track: 3
+    BeatPosition: 30
+  - Track: 1
+    BeatPosition: 31
+  - Track: 0
+    BeatPosition: 31.5
+  - Track: 1
+    BeatPosition: 32
+  - Track: 0
+    BeatPosition: 32.5
+  - Track: 2
+    BeatPosition: 33
+  - Track: 3
+    BeatPosition: 33.5
+  - Track: 0
+    BeatPosition: 34
+  - Track: 1
+    BeatPosition: 34.5
+  - Track: 3
+    BeatPosition: 34.75
+  - Track: 2
+    BeatPosition: 35.25
+  - Track: 2
+    BeatPosition: 36
+  - Track: 1
+    BeatPosition: 36.5
+  - Track: 3
+    BeatPosition: 37
+  - Track: 0
+    BeatPosition: 37.5
+  - Track: 1
+    BeatPosition: 38
+  - Track: 2
+    BeatPosition: 38.5
+  - Track: 3
+    BeatPosition: 38.75
+  - Track: 0
+    BeatPosition: 39.25
+  - Track: 2
+    BeatPosition: 39.5
+  - Track: 1
+    BeatPosition: 40
+  - Track: 1
+    BeatPosition: 40.5
+  - Track: 3
+    BeatPosition: 41
+  - Track: 3
+    BeatPosition: 41.5
+  - Track: 0
+    BeatPosition: 42
+  - Track: 3
+    BeatPosition: 42.5
+  - Track: 2
+    BeatPosition: 42.75
+  - Track: 0
+    BeatPosition: 43.25
+  - Track: 2
+    BeatPosition: 44
+  - Track: 1
+    BeatPosition: 44.5
+  - Track: 3
+    BeatPosition: 45
+  - Track: 0
+    BeatPosition: 45.5
+  - Track: 1
+    BeatPosition: 46
+  - Track: 2
+    BeatPosition: 46.5
+  - Track: 3
+    BeatPosition: 46.75
+  - Track: 0
+    BeatPosition: 47.25
+  - Track: 2
+    BeatPosition: 47.5
+  - Track: 0
+    BeatPosition: 48
+  - Track: 3
+    BeatPosition: 48.5
+  - Track: 1
+    BeatPosition: 49
+  - Track: 3
+    BeatPosition: 49.5
+  - Track: 2
+    BeatPosition: 49.75
+  - Track: 0
+    BeatPosition: 50
+  - Track: 3
+    BeatPosition: 50.5
+  - Track: 1
+    BeatPosition: 50.75
+  - Track: 0
+    BeatPosition: 51.25
+  - Track: 2
+    BeatPosition: 52
+  - Track: 1
+    BeatPosition: 52.5
+  - Track: 3
+    BeatPosition: 53
+  - Track: 0
+    BeatPosition: 53.5
+  - Track: 2
+    BeatPosition: 53.75
+  - Track: 1
+    BeatPosition: 54
+  - Track: 2
+    BeatPosition: 54.5
+  - Track: 3
+    BeatPosition: 54.75
+  - Track: 0
+    BeatPosition: 55.25
+  - Track: 2
+    BeatPosition: 55.5
+  - Track: 1
+    BeatPosition: 56
+  - Track: 1
+    BeatPosition: 56.5
+  - Track: 3
+    BeatPosition: 57
+  - Track: 3
+    BeatPosition: 57.5
+  - Track: 0
+    BeatPosition: 58
+  - Track: 3
+    BeatPosition: 58.5
+  - Track: 2
+    BeatPosition: 58.75
+  - Track: 0
+    BeatPosition: 59.25
+  - Track: 0
+    BeatPosition: 60
+  - Track: 1
+    BeatPosition: 60.5
+  - Track: 3
+    BeatPosition: 61
+  - Track: 0
+    BeatPosition: 61.5
+  - Track: 0
+    BeatPosition: 62
+  - Track: 1
+    BeatPosition: 62.5
+  - Track: 3
+    BeatPosition: 62.75
+  - Track: 2
+    BeatPosition: 63.25
+  - Track: 0
+    BeatPosition: 63.5
+  - Track: 3
+    BeatPosition: 64
+  - Track: 0
+    BeatPosition: 66
+  - Track: 1
+    BeatPosition: 68
+  - Track: 2
+    BeatPosition: 70
+  - Track: 1
+    BeatPosition: 72
+  - Track: 2
+    BeatPosition: 74
+  - Track: 3
+    BeatPosition: 76
+  - Track: 0
+    BeatPosition: 78
+  - Track: 1
+    BeatPosition: 80

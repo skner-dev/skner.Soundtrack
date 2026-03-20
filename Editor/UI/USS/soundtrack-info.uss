@@ -1,0 +1,12 @@
+﻿.soundtrack-clip-info {
+    padding: 6px;
+	flex-grow: 1;
+}
+
+.soundtrack-clip-info-label {
+	-unity-font-style: bold;
+	font-size: 18px;
+}
+
+.soundtrack-layer-info-label {
+}

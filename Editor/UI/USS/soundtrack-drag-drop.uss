@@ -1,0 +1,27 @@
+﻿.soundtrack-editor-drag-drop-area {
+    flex-grow: 1;
+    flex-shrink: 0;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 5px;
+    border-width: 2px;
+
+    border-color: var(--soundtrack-editor-colors-default-border); 
+    background-color: var(--soundtrack-editor-colors-drag-drop-background);
+}
+
+.soundtrack-editor-drag-drop-area.valid-drag {
+    border-width: 8px;
+    background-color: var(--soundtrack-editor-colors-drag-drop-background-valid);
+}
+
+.soundtrack-editor-drag-drop-label {
+    font-size: 14px;
+    --unity-text-align: middle-center;
+}
+
+.soundtrack-editor-drag-drop-label.valid-drag {
+    font-size: 13.5px;
+}

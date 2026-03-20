@@ -1,0 +1,117 @@
+﻿.soundtrack-entity-list {
+	flex-grow: 0;
+	flex-shrink: 0;
+	flex-direction: column;
+	align-self: stretch;
+}
+
+.soundtrack-entity-list-left-neighbor {
+    border-left-width: 2px;
+    border-left-color: var(--soundtrack-editor-colors-entity-list-border);
+}
+
+.soundtrack-layer-list {
+	width: 27%;
+}
+
+.soundtrack-sequence-list {
+	width: 30%;
+}
+
+.soundtrack-jump-list {
+	width: 43%;
+}
+
+.soundtrack-entity-list-title-container {
+	flex-direction: row;
+	-unity-text-align: middle-center; 
+
+    margin: 0px;
+    height: 35px;
+    padding-left: 6px;
+
+    border-bottom-width: 1px;
+
+	background-color: var(--soundtrack-editor-colors-entity-list-title-background); 
+    border-bottom-color: var(--soundtrack-editor-colors-entity-list-title-background); 
+}
+
+.soundtrack-inspector-list-title-icon {
+	flex-grow: 0;
+    flex-shrink: 0;
+
+    width: 25px;
+    margin-right: 5px;
+}
+
+.soundtrack-entity-list-title-label {
+    font-size: 20px;
+	-unity-font-style: bold;
+	color: var(--soundtrack-editor-colors-title-label);
+
+	margin-left: 2px;
+}
+
+.soundtrack-entity-list-list-view {
+	padding-top: 3px;
+	padding-left: 3px;
+	padding-right: 3px;
+}
+
+.soundtrack-entity-list-list-view .unity-list-view__reorderable-handle {
+	min-width: 0px;
+	max-width: 0px;
+}
+
+.soundtrack-entity-list-list-view .unity-list-view__reorderable-item__container {
+	margin: 0px;
+	padding: 0px;
+}
+
+.soundtrack-entity-list-buttons-container {
+	flex-direction: row;
+	justify-content: flex-end;
+
+	padding-left: 3px;
+	padding-right: 3px;
+	padding-bottom: 3px;
+}
+
+.soundtrack-entity-list-button {
+	flex-grow: 0;
+	flex-shrink: 1; 
+	height: 30px;
+	width: 40px;
+	-unity-text-align: middle-center; 
+	font-size: 16px;
+
+	margin-top: 2px; 
+    margin-right: 2px;
+    margin-bottom: 2px; 
+    margin-left: 1px; 
+}
+
+.soundtrack-entity-list-notification {
+    flex-direction: row;
+
+    height: 60px;
+    width: auto; 
+}
+
+.soundtrack-entity-list-notification-label {
+	align-self: center;
+	-unity-text-align: middle-center; 
+}
+
+.soundtrack-entity-list-line {
+	flex-grow: 1; 
+	align-self: center;
+
+    height: 1px;
+    margin: 5px;
+
+    border-radius: 3px;
+
+    background-color: var(--soundtrack-editor-colors-entity-list-line-background);
+}
+

@@ -1,0 +1,79 @@
+﻿.soundtrack-editor-view-toggle {
+    width: 110px;
+    height: 30px;
+
+    margin: 6px;
+
+    align-self: center;
+}
+
+.soundtrack-editor-view-toggle-background {
+    position: relative;
+    flex-direction: row;
+        
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: var(--soundtrack-editor-colors-mode-toggle-background);
+    
+    border-radius: 5px;
+}
+
+.soundtrack-editor-view-toggle-foreground {
+    position: absolute;
+
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    
+    border-width: 2px;
+    border-radius: 5px;
+
+    border-color: var(--soundtrack-editor-colors-mode-toggle-border); 
+
+    width: 100%;
+    height: 100%;
+}
+
+.soundtrack-editor-view-toggle-label {
+    width: 50%;
+    -unity-text-align: middle-center;
+    font-size: 14px;
+    color: white;
+}
+
+.soundtrack-editor-view-toggle-thumb {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+
+    background-color: var(--soundtrack-editor-colors-mode-toggle-thumb-background);
+    
+    border-left-width: 2px;
+    border-right-width: 2px;
+
+    border-left-color: var(--soundtrack-editor-colors-mode-toggle-thumb-border); 
+    border-right-color: var(--soundtrack-editor-colors-mode-toggle-thumb-border); 
+
+    border-radius: 5px;
+
+    transition-property: left, background-color;
+    transition-duration: 0.1s;
+}
+
+.soundtrack-editor-view-toggle-test .soundtrack-editor-view-toggle-thumb  {
+    left: 50%;
+    background-color: var(--soundtrack-editor-colors-mode-toggle-thumb-background-active);
+}
+
+.soundtrack-editor-view-toggle-edit .soundtrack-editor-view-toggle-thumb {
+    left: 0;
+    background-color: var(--soundtrack-editor-colors-mode-toggle-thumb-background);
+}

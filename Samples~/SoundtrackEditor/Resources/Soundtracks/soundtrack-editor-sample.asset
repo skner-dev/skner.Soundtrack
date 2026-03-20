@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d9a97e40a519824b91be5a70bfa1666, type: 3}
+  m_Name: soundtrack-editor-sample
+  m_EditorClassIdentifier: 
+  SoundtrackLayers:
+  - Name: Base Chords
+    ColorTag: {r: 0.8763162, g: 0.12798497, b: 0.50443286, a: 1}
+    AudioClip: {fileID: 8300000, guid: 13505c38bddc7944586ee95029403628, type: 3}
+    Bpm: 90
+    StartOffset:
+      DurationReference: 0
+      Value: 10
+      Unit: 0
+    TimeSignature:
+      BeatsPerMeasure: 4
+  - Name: Extra Chords
+    ColorTag: {r: 0.18309437, g: 0.71676636, b: 0.8584533, a: 1}
+    AudioClip: {fileID: 8300000, guid: 1bed88d66ede7a949a8593083ab822cf, type: 3}
+    Bpm: 90
+    StartOffset:
+      DurationReference: 0
+      Value: 0
+      Unit: 1
+    TimeSignature:
+      BeatsPerMeasure: 4
+  - Name: Drums
+    ColorTag: {r: 0.8925333, g: 0.1607542, b: 0.5982154, a: 1}
+    AudioClip: {fileID: 8300000, guid: 66f411b1415f25843b7233f165e1d453, type: 3}
+    Bpm: 90
+    StartOffset:
+      DurationReference: 0
+      Value: 0
+      Unit: 1
+    TimeSignature:
+      BeatsPerMeasure: 4
+  - Name: Melody
+    ColorTag: {r: 0.8649312, g: 0.14587037, b: 0.4941082, a: 1}
+    AudioClip: {fileID: 8300000, guid: a485499745ad8144988c4b8f03432d34, type: 3}
+    Bpm: 90
+    StartOffset:
+      DurationReference: 0
+      Value: 0
+      Unit: 1
+    TimeSignature:
+      BeatsPerMeasure: 4
+  SoundtrackSequences:
+  - Name: Loop 1
+    ColorTag: {r: 0.8963405, g: 0.19322772, b: 0.5648058, a: 1}
+    Loop:
+      Enabled: 1
+      StartIndex: 0
+    SoundtrackJumps:
+    - Name: 
+      ColorTag: {r: 0.14535855, g: 0.7102488, b: 0.8288243, a: 1}
+      From:
+        TimeReference: 2
+        Value: 6
+        Unit: 3
+      To:
+        TimeReference: 2
+        Value: 2
+        Unit: 3
+      BlendSettings:
+        FadeInDuration:
+          DurationReference: 0
+          Value: 0
+          Unit: 1
+        FadeOutDuration:
+          DurationReference: 0
+          Value: 0
+          Unit: 1
+  - Name: Loop 2
+    ColorTag: {r: 0.12562731, g: 0.81915003, b: 0.11760665, a: 1}
+    Loop:
+      Enabled: 1
+      StartIndex: 1
+    SoundtrackJumps:
+    - Name: 
+      ColorTag: {r: 0.85965705, g: 0.6862184, b: 0.13811591, a: 1}
+      From:
+        TimeReference: 3
+        Value: 0
+        Unit: 3
+      To:
+        TimeReference: 2
+        Value: 6
+        Unit: 3
+      BlendSettings:
+        FadeInDuration:
+          DurationReference: 1
+          Value: 0.1
+          Unit: 0
+        FadeOutDuration:
+          DurationReference: 1
+          Value: 0.1
+          Unit: 0
+    - Name: 
+      ColorTag: {r: 0.8606454, g: 0.18183315, b: 0.59302634, a: 1}
+      From:
+        TimeReference: 2
+        Value: 14
+        Unit: 3
+      To:
+        TimeReference: 2
+        Value: 10
+        Unit: 3
+      BlendSettings:
+        FadeInDuration:
+          DurationReference: 0
+          Value: 0
+          Unit: 1
+        FadeOutDuration:
+          DurationReference: 0
+          Value: 0
+          Unit: 1
