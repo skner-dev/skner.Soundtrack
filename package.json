@@ -1,6 +1,6 @@
 {
   "name": "com.skner.soundtrack",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "skner's Soundtrack",
   "description": "A robust and flexible Soundtrack player and manager for Unity.",
   "documentationUrl": "https://github.com/skner-dev/Soundtrack/tree/master/Documentation~",
@@ -23,7 +23,7 @@
       "description": "Contains an example Soundtrack Clip using all the available features, created with the Soundtrack Editor.",
       "path": "Samples~/SoundtrackEditor"
     },
-        {
+    {
       "displayName": "Simple Rhythm Game",
       "description": "Contains a very simple rhythm game using the rhythm provided by skner's Soundtrack.",
       "path": "Samples~/SimpleRhythmGame"

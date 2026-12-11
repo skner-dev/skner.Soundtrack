@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.0.1] - 2026-12-11
+
+= Fixed runtime error due to a UnityEditor reference
+
 ## [1.0.0] - 2026-03-20
 
 - Initial package release
