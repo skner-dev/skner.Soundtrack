@@ -1,16 +1,22 @@
-﻿using UnityEditor;
-
-namespace skner.Soundtrack.Models
+﻿namespace skner.Soundtrack.Models
 {
 
     public abstract record SoundtrackPlaybackEvent() : ISoundtrackPlaybackEvent
     {
-        public string EventDescription => $"{ObjectNames.NicifyVariableName(this.GetType().Name[..^5])}";
+#if UNITY_EDITOR
+        public string EventDescription => $"{UnityEditor.ObjectNames.NicifyVariableName(this.GetType().Name[..^5])}";
+#else
+        public string EventDescription => this.GetType().Name[..^5];
+#endif
     };
 
     public abstract record SoundtrackPlaybackEvent<TData>(TData Data) : ISoundtrackPlaybackEvent
     {
-        public string EventDescription => $"{ObjectNames.NicifyVariableName(this.GetType().Name[..^5])}: {Data}";
+#if UNITY_EDITOR
+        public string EventDescription => $"{UnityEditor.ObjectNames.NicifyVariableName(this.GetType().Name[..^5])}: {Data}";
+#else
+        public string EventDescription => $"{this.GetType().Name[..^5]}: {Data}";
+#endif
     };
 
     public record PlaybackStartedEvent : SoundtrackPlaybackEvent;
